@@ -2,6 +2,7 @@ package main
 
 import (
 	"encoding/json"
+	"fmt"
 	"log"
 	"math/rand"
 	"net/http"
@@ -28,6 +29,7 @@ type ErrorResponse struct {
 }
 
 func main() {
+	fmt.Println("hello")
 	http.HandleFunc("/health", healthHandler)
 	http.HandleFunc("/calculate", calculateHandler)
 
